@@ -3,23 +3,23 @@ import React from "react";
 
 export const navItemsData = [
   {
-    name: "Home",
+    name: "Inicio",
     url: "/",
   },
   {
-    name: "Courses",
+    name: "Cursos",
     url: "/courses",
   },
   {
-    name: "About",
+    name: "Nosotros",
     url: "/about",
   },
   {
-    name: "Policy",
+    name: "Políticas",
     url: "/policy",
   },
   {
-    name: "FAQ",
+    name: "Preguntas",
     url: "/faq",
   },
 ];

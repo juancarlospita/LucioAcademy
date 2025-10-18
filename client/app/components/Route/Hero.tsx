@@ -67,7 +67,7 @@ const Hero: FC<Props> = (props) => {
             <div className="w-full lg:w-[90%] xl:w-[85%] h-[50px] lg:h-[60px] bg-transparent relative">
               <input
                 type="search"
-                placeholder="Search Courses..."
+                placeholder="Buscar cursos de trading..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 className="bg-white/10 backdrop-blur-sm border-2 border-white/20 dark:border-white/30 rounded-[15px] lg:rounded-[20px] p-3 lg:p-4 w-full h-full outline-none text-white placeholder:text-white/70 text-[16px] sm:text-[18px] lg:text-[20px] font-[500] font-Josefin transition-all duration-300 focus:border-white/50 focus:bg-white/20 pr-[60px] lg:pr-[70px]"
@@ -101,12 +101,12 @@ const Hero: FC<Props> = (props) => {
                 />
               </div>
               <p className="font-Josefin text-white text-center sm:text-left lg:pl-3 text-[14px] sm:text-[16px] lg:text-[18px] font-[500] opacity-90">
-                500K+ People already trusted us.{" "}
+                10,000+ Traders ya confían en nosotros.{" "}
                 <Link
                   href="/courses"
                   className="text-[#39c1f3] hover:text-[#2563eb] transition-colors duration-300 font-semibold"
                 >
-                  View Courses
+                  Ver Cursos
                 </Link>{" "}
               </p>
             </div>

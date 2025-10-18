@@ -18,9 +18,9 @@ const Page: FC<Props> = (props) => {
   return (
     <div>
       <Heading
-        title="ELearning"
-        description="ELearning is a platform for students to learn and get help from teachers"
-        keywords="Prograaming,MERN,Redux,Machine Learning"
+        title="Lucio Academy - Academia de Trading"
+        description="Aprende trading desde cero hasta experto con la mejor academia de trading en español. Cursos certificados, soporte 24/7 y comunidad de traders profesionales."
+        keywords="trading,forex,bolsa,mercados financieros,análisis técnico,análisis fundamental,lucio academy,curso trading,aprender trading"
       />
       <Header
         open={open}

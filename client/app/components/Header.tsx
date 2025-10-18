@@ -97,7 +97,7 @@ const Header: FC<Props> = ({ activeItem, setOpen, route, open, setRoute }) => {
                 href={"/"}
                 className={`text-[20px] sm:text-[25px] lg:text-[28px] font-Poppins font-[600] text-black dark:text-white hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300`}
               >
-                ELearning
+                Lucio Academy
               </Link>
             </div>
             <div className="flex items-center gap-2 sm:gap-4 lg:gap-6">
@@ -145,15 +145,15 @@ const Header: FC<Props> = ({ activeItem, setOpen, route, open, setRoute }) => {
             <div className="flex items-center justify-center gap-8 text-sm">
               <div className="flex items-center gap-2">
                 <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
-                <span className="text-gray-700 dark:text-gray-300 font-medium">Live Support</span>
+                <span className="text-gray-700 dark:text-gray-300 font-medium">Soporte 24/7</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-2 h-2 bg-blue-400 rounded-full animate-pulse"></div>
-                <span className="text-gray-700 dark:text-gray-300 font-medium">Certificate</span>
+                <span className="text-gray-700 dark:text-gray-300 font-medium">Certificación</span>
               </div>
               <div className="flex items-center gap-2">
                 <div className="w-2 h-2 bg-purple-400 rounded-full animate-pulse"></div>
-                <span className="text-gray-700 dark:text-gray-300 font-medium">Lifetime Access</span>
+                <span className="text-gray-700 dark:text-gray-300 font-medium">Acceso Vitalicio</span>
               </div>
             </div>
           </div>
@@ -169,7 +169,7 @@ const Header: FC<Props> = ({ activeItem, setOpen, route, open, setRoute }) => {
             <div className="w-[85%] sm:w-[70%] fixed z-[999999999] h-screen bg-white dark:bg-slate-900 dark:bg-opacity-95 top-0 right-0 overflow-y-auto shadow-2xl">
               <div className="flex justify-between items-center p-4 border-b dark:border-gray-700">
                 <Link href="/" className="text-[20px] font-Poppins font-[600] text-black dark:text-white">
-                  ELearning
+                  Lucio Academy
                 </Link>
                 <HiOutlineX
                   size={25}
@@ -189,7 +189,7 @@ const Header: FC<Props> = ({ activeItem, setOpen, route, open, setRoute }) => {
                       className="w-[30px] h-[30px] rounded-full"
                       style={{border: activeItem === 5 ? "2px solid #37a39a" : "none"}}
                     />
-                    <span className="text-black dark:text-white">Profile</span>
+                    <span className="text-black dark:text-white">Perfil</span>
                   </Link>
                 ) : (
                   <button
@@ -200,13 +200,13 @@ const Header: FC<Props> = ({ activeItem, setOpen, route, open, setRoute }) => {
                     }}
                   >
                     <HiOutlineUserCircle size={25} className="dark:text-white text-black" />
-                    <span className="text-black dark:text-white">Login</span>
+                    <span className="text-black dark:text-white">Iniciar Sesión</span>
                   </button>
                 )}
               </div>
               <div className="p-4 mt-auto">
                 <p className="text-[14px] text-gray-600 dark:text-gray-400 text-center">
-                  Copyright © 2023 ELearning
+                  Copyright © 2025 Lucio Academy
                 </p>
               </div>
             </div>

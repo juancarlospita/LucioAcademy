@@ -21,9 +21,9 @@ type Props = {
 
 const schema = Yup.object().shape({
   email: Yup.string()
-    .email("Invalid email!")
-    .required("Please enter your email!"),
-  password: Yup.string().required("Please enter your password!").min(6),
+    .email("¡Email inválido!")
+    .required("¡Por favor ingresa tu email!"),
+  password: Yup.string().required("¡Por favor ingresa tu contraseña!").min(6),
 });
 
 const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
@@ -39,7 +39,7 @@ const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
 
   useEffect(() => {
     if (isSuccess) {
-      toast.success("Login Successfully!");
+      toast.success("¡Inicio de sesión exitoso!");
       setOpen(false);
       refetch();
     }
@@ -55,10 +55,10 @@ const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
 
   return (
     <div className="w-full">
-      <h1 className={`${styles.title}`}>Login with ELearning</h1>
+      <h1 className={`${styles.title}`}>Iniciar Sesión con Lucio Academy</h1>
       <form onSubmit={handleSubmit}>
         <label className={`${styles.label}`} htmlFor="email">
-          Enter your Email
+          Ingresa tu Email
         </label>
         <input
           type="email"
@@ -66,7 +66,7 @@ const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
           value={values.email}
           onChange={handleChange}
           id="email"
-          placeholder="loginmail@gmail.com"
+          placeholder="tuemail@gmail.com"
           className={`${errors.email && touched.email && "border-red-500"} ${
             styles.input
           }`}
@@ -76,7 +76,7 @@ const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
         )}
         <div className="w-full mt-5 relative mb-1">
           <label className={`${styles.label}`} htmlFor="email">
-            Enter your password
+            Ingresa tu contraseña
           </label>
           <input
             type={!show ? "password" : "text"}
@@ -84,7 +84,7 @@ const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
             value={values.password}
             onChange={handleChange}
             id="password"
-            placeholder="password!@%"
+            placeholder="tucontraseña123"
             className={`${
               errors.password && touched.password && "border-red-500"
             } ${styles.input}`}
@@ -107,11 +107,11 @@ const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
           )}
         </div>
         <div className="w-full mt-5">
-          <input type="submit" value="Login" className={`${styles.button}`} />
+          <input type="submit" value="Iniciar Sesión" className={`${styles.button}`} />
         </div>
         <br />
         <h5 className="text-center pt-4 font-Poppins text-[14px] text-black dark:text-white">
-          Or join with
+          O únete con
         </h5>
         <div className="flex items-center justify-center my-3">
           <FcGoogle size={30} className="cursor-pointer mr-2"
@@ -120,12 +120,12 @@ const Login: FC<Props> = ({ setRoute, setOpen,refetch }) => {
           <AiFillGithub size={30} className="cursor-pointer ml-2" onClick={() => signIn("github")} />
         </div>
         <h5 className="text-center pt-4 font-Poppins text-[14px]">
-          Not have any account?{" "}
+          ¿No tienes cuenta?{" "}
           <span
             className="text-[#2190ff] pl-1 cursor-pointer"
             onClick={() => setRoute("Sign-Up")}
           >
-            Sign up
+            Regístrate
           </span>
         </h5>
       </form>

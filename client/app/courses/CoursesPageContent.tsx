@@ -57,20 +57,21 @@ const CoursesPageContent: React.FC<Props> = () => {
           />
           <div className="w-[95%] max-w-7xl mx-auto min-h-[70vh] px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
             <Heading
-              title={"All courses - Elearning"}
-              description={"Elearning is a programming community."}
+              title={"Cursos de Trading - Lucio Academy"}
+              description={"Aprende trading profesional con los mejores cursos en español. Desde principiante hasta experto, domina los mercados financieros con nuestra metodología probada."}
               keywords={
-                "programming community, coding courses, expert advice, tutorials, articles, resources, projects, events, jobs, collaboration"
+                "cursos trading, aprender trading, forex, criptomonedas, análisis técnico, análisis fundamental, bolsa, mercados financieros, lucio academy"
               }
             />
             
             {/* Page Header */}
             <div className="text-center mb-8 lg:mb-12">
               <h1 className="text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900 dark:text-white mb-4">
-                Explore Our Courses
+                Domina el Trading desde Cero hasta Experto
               </h1>
               <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-                Discover a wide range of programming courses designed to help you master the latest technologies and advance your career.
+                Descubre nuestra colección completa de cursos de trading diseñados para transformar tu vida financiera. 
+                Desde análisis técnico hasta gestión de riesgo, aprende con los mejores traders profesionales.
               </p>
             </div>
             
@@ -78,7 +79,7 @@ const CoursesPageContent: React.FC<Props> = () => {
             <div className="w-full mb-8 lg:mb-12">
               <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 lg:gap-8">
                 <h3 className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white">
-                  Filter by Category:
+                  Filtrar por Categoría:
                 </h3>
                 <div className="flex items-center flex-wrap gap-2 sm:gap-3 lg:gap-4">
                   <div
@@ -89,7 +90,7 @@ const CoursesPageContent: React.FC<Props> = () => {
                     }`}
                     onClick={() => setCategory("All")}
                   >
-                    All Courses
+                    Todos los Cursos
                   </div>
                   {categories &&
                     categories.map((item: any, index: number) => (
@@ -113,7 +114,7 @@ const CoursesPageContent: React.FC<Props> = () => {
             {/* Results Count */}
             <div className="mb-6 lg:mb-8">
               <p className="text-gray-600 dark:text-gray-400 text-sm lg:text-base">
-                {courses ? `${courses.length} course${courses.length !== 1 ? 's' : ''} found` : 'Loading courses...'}
+                {courses ? `${courses.length} curso${courses.length !== 1 ? 's' : ''} encontrado${courses.length !== 1 ? 's' : ''}` : 'Cargando cursos...'}
               </p>
             </div>
             
@@ -126,12 +127,12 @@ const CoursesPageContent: React.FC<Props> = () => {
                   </svg>
                 </div>
                 <h3 className="text-xl lg:text-2xl font-semibold text-gray-900 dark:text-white mb-2">
-                  {search ? "No courses found!" : "No courses in this category"}
+                  {search ? "¡No se encontraron cursos!" : "No hay cursos en esta categoría"}
                 </h3>
                 <p className="text-gray-600 dark:text-gray-400 max-w-md">
                   {search 
-                    ? "Try adjusting your search terms or browse all courses."
-                    : "Please try another category or check back later for new courses."
+                    ? "Intenta ajustar tus términos de búsqueda o explora todos los cursos."
+                    : "Por favor intenta con otra categoría o regresa más tarde para ver nuevos cursos."
                   }
                 </p>
               </div>

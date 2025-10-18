@@ -9,9 +9,9 @@ const Footer = (props: Props) => {
       <div className="w-[95%] max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div className="space-y-4 lg:space-y-6">
-            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">About ELearning</h3>
+            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">Sobre Lucio Academy</h3>
             <p className="text-gray-600 dark:text-gray-400 text-sm lg:text-base leading-relaxed">
-              Empowering learners worldwide with cutting-edge programming courses and expert-led tutorials.
+              Empoderando a traders de todo el mundo con cursos de trading de vanguardia y tutoriales dirigidos por expertos.
             </p>
             <ul className="space-y-3 lg:space-y-4">
               <li>
@@ -20,7 +20,7 @@ const Footer = (props: Props) => {
                   className="text-[14px] sm:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300 flex items-center group"
                 >
                   <span className="w-2 h-2 bg-[#39c1f3] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                  Our Story
+                  Nuestra Historia
                 </Link>
               </li>
               <li>
@@ -29,7 +29,7 @@ const Footer = (props: Props) => {
                   className="text-[14px] sm:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300 flex items-center group"
                 >
                   <span className="w-2 h-2 bg-[#39c1f3] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                  Privacy Policy
+                  Política de Privacidad
                 </Link>
               </li>
               <li>
@@ -38,13 +38,13 @@ const Footer = (props: Props) => {
                   className="text-[14px] sm:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300 flex items-center group"
                 >
                   <span className="w-2 h-2 bg-[#39c1f3] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                  FAQ
+                  Preguntas Frecuentes
                 </Link>
               </li>
             </ul>
           </div>
           <div className="space-y-4 lg:space-y-6">
-            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">Quick Links</h3>
+            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">Enlaces Rápidos</h3>
             <ul className="space-y-3 lg:space-y-4">
               <li>
                 <Link
@@ -52,7 +52,7 @@ const Footer = (props: Props) => {
                   className="text-[14px] sm:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300 flex items-center group"
                 >
                   <span className="w-2 h-2 bg-[#39c1f3] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                  Browse Courses
+                  Explorar Cursos
                 </Link>
               </li>
               <li>
@@ -61,7 +61,7 @@ const Footer = (props: Props) => {
                   className="text-[14px] sm:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300 flex items-center group"
                 >
                   <span className="w-2 h-2 bg-[#39c1f3] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                  My Account
+                  Mi Cuenta
                 </Link>
               </li>
               <li>
@@ -70,13 +70,13 @@ const Footer = (props: Props) => {
                   className="text-[14px] sm:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300 flex items-center group"
                 >
                   <span className="w-2 h-2 bg-[#39c1f3] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                  Course Dashboard
+                  Panel de Cursos
                 </Link>
               </li>
             </ul>
           </div>
           <div className="space-y-4 lg:space-y-6">
-            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">Connect With Us</h3>
+            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">Conéctate con Nosotros</h3>
             <ul className="space-y-3 lg:space-y-4">
               <li>
                 <Link
@@ -84,7 +84,7 @@ const Footer = (props: Props) => {
                   className="text-[14px] sm:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300 flex items-center group"
                 >
                   <span className="w-2 h-2 bg-[#39c1f3] rounded-full mr-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
-                  YouTube Channel
+                  Canal de YouTube
                 </Link>
               </li>
               <li>
@@ -108,7 +108,7 @@ const Footer = (props: Props) => {
             </ul>
           </div>
           <div className="space-y-4 lg:space-y-6">
-            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">Contact Information</h3>
+            <h3 className="text-[20px] lg:text-[22px] font-bold text-gray-900 dark:text-white">Información de Contacto</h3>
             <div className="space-y-3 lg:space-y-4">
               <div className="flex items-start gap-3">
                 <div className="w-6 h-6 bg-gradient-to-r from-[#39c1f3] to-[#2563eb] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
@@ -118,7 +118,7 @@ const Footer = (props: Props) => {
                 </div>
                 <div>
                   <p className="text-[14px] lg:text-base text-gray-600 dark:text-gray-400 break-words">
-                    +91 9373642448
+                    +971 50 123 4567
                   </p>
                 </div>
               </div>
@@ -130,7 +130,7 @@ const Footer = (props: Props) => {
                 </div>
                 <div>
                   <p className="text-[14px] lg:text-base text-gray-600 dark:text-gray-400 break-words">
-                    Building Name, Flat-1102, Warje, Pune, Maharashtra, India
+                    Umm Al Quwain Free Trade Zone, UAE
                   </p>
                 </div>
               </div>
@@ -143,7 +143,7 @@ const Footer = (props: Props) => {
                 </div>
                 <div>
                   <p className="text-[14px] lg:text-base text-gray-600 dark:text-gray-400 break-words">
-                    begroup.project4@gmail.com
+                    info@lucioacademyfx.com
                   </p>
                 </div>
               </div>
@@ -155,19 +155,19 @@ const Footer = (props: Props) => {
         <div className="hidden lg:block mt-12 pt-8 border-t border-gray-200 dark:border-gray-700">
           <div className="max-w-2xl mx-auto text-center">
             <h4 className="text-xl font-semibold text-gray-900 dark:text-white mb-4">
-              Stay Updated with Our Latest Courses
+              Mantente Actualizado con Nuestros Últimos Cursos
             </h4>
             <p className="text-gray-600 dark:text-gray-400 mb-6">
-              Subscribe to our newsletter and never miss out on new courses and learning opportunities.
+              Suscríbete a nuestro boletín y nunca te pierdas nuevos cursos y oportunidades de aprendizaje.
             </p>
             <div className="flex gap-3 max-w-md mx-auto">
               <input
                 type="email"
-                placeholder="Enter your email"
+                placeholder="Ingresa tu email"
                 className="flex-1 px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-[#39c1f3] focus:border-transparent bg-white dark:bg-gray-800 text-gray-900 dark:text-white"
               />
               <button className="px-6 py-3 bg-gradient-to-r from-[#39c1f3] to-[#2563eb] text-white rounded-lg hover:from-[#2563eb] hover:to-[#1d4ed8] transition-all duration-300 font-medium">
-                Subscribe
+                Suscribirse
               </button>
             </div>
           </div>
@@ -176,14 +176,14 @@ const Footer = (props: Props) => {
         <div className="border-t border-gray-200 dark:border-gray-700 pt-8 mt-8 lg:mt-12">
           <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
             <p className="text-center lg:text-left text-[14px] lg:text-base text-gray-600 dark:text-gray-400">
-              Copyright © 2023 ELearning | All Rights Reserved
+              Copyright © 2025 Lucio Academy | Todos los Derechos Reservados
             </p>
             <div className="flex items-center justify-center lg:justify-end gap-6">
               <Link href="/terms" className="text-[14px] lg:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300">
-                Terms of Service
+                Términos de Servicio
               </Link>
               <Link href="/privacy" className="text-[14px] lg:text-base text-gray-600 dark:text-gray-400 hover:text-[#39c1f3] dark:hover:text-[#39c1f3] transition-colors duration-300">
-                Privacy Policy
+                Política de Privacidad
               </Link>
             </div>
           </div>
